@@ -18,7 +18,6 @@ extracted_data = load_pdf(data="Data/")
 text_chunks=text_split(extracted_data)
 embeddings = download_huggingface_embeddings()
 
-#pc = Pinecone(api_key="cead5471-f04c-4ec8-acfe-c6d9132564f5")
 pc = Pinecone(api_key=PINECONE_API_KEY)
 
 index_name = "medical-chatbot"
